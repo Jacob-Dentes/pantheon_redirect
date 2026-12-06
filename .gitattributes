@@ -1,0 +1,4 @@
+# A signature covers the document's bytes exactly, so nothing may rewrite its line endings. A
+# checkout that turned them into CRLF would serve a document that verifies against nothing, and
+# the failure would read as a bad signature rather than a bad checkout.
+identity.txt -text
